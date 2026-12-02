@@ -23,3 +23,8 @@ playground_series/predicting_credit_card_fraud/data/test.csv
 playground_series/predicting_credit_card_fraud/data/sample_submission.csv
 playground_series/predicting_credit_card_fraud/data/train.csv
 playground_series/predicting_credit_card_fraud/.DS_Store
+playground_series/predicting_employee_attrition/data/train.csv
+playground_series/predicting_employee_attrition/data/test.csv
+playground_series/predicting_employee_attrition/data/sample_submission.csv
+playground_series/predicting_employee_attrition/.DS_Store
+playground_series/predicting_employee_attrition/catboost_info/
